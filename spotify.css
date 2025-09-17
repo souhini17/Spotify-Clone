@@ -1,0 +1,436 @@
+*{
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    color: white;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    overflow: hidden;
+}
+
+.main{
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+
+.sidebar{
+    background-color: #000;
+    width: 350px;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+}
+
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+
+.music-player{
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 72px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav {
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+}
+
+.nav-option{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+
+.nav-option:hover{
+    opacity: 1;
+}
+
+.nav-option i{
+    font-size: 1.25rem;
+}
+
+.nav-option a{
+    font-size: 1rem;
+    margin-left: 1rem;
+}
+
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+}
+
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lib-option img{
+    height: 1.25rem;
+    width: 1.25rem;
+}
+
+.icons{
+    font-size: 1.25rem;
+    display: flex;
+}
+
+.icons i{
+    opacity: 0.7;
+    margin-right: 1rem;
+}
+
+.icons i:hover{
+    opacity: 1;
+}
+
+.box{
+    background-color: #232323;
+    color: white;
+    border-radius: 8px;
+    padding: 16px;             
+    margin: 12px 0;
+}
+
+.box h4{
+    font-size: 16px;
+    margin-bottom: 12px; 
+    font-weight: 600;
+    color: white;
+}
+
+.box-p1 {
+    font-size: 1rem;
+    font-weight: 500;
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 12px; 
+}
+
+.box-p2 {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    margin-bottom: 12px;
+}
+
+.badge{
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 8px 16px;
+    font-weight: bold;
+    margin: 0.5rem;
+    color:black;
+    height: 2rem;
+    width: fit-content;
+    cursor: pointer;
+}
+
+.dark-badge{
+   background-color: #000;
+   color: white; 
+}
+
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sticky-nav-icons img{
+    margin-left: 0.75rem;
+}
+
+.sticky-nav-options{
+    display: flex;
+    align-items: center;
+    align-items: center;
+}
+
+.nav-items{
+    margin-right: 1rem;
+}
+
+@media(max-width: 1000px){
+    .hide{
+        display: none;
+    }
+}
+
+.card{
+    background-color: #232323;
+    width: 133px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-right: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-top: 1rem;
+
+}
+
+.card-container{
+    display: flex;
+    margin-bottom: 2rem;
+    margin-top: 1rem;  
+    overflow-x: auto;
+    padding-bottom: 1rem;    
+    flex-wrap: wrap;
+}
+
+
+.card-img{
+    width: 100px;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-title{
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-info{
+    font-size: 0.85rem;
+    opacity: 0.8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.footer{
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.line{
+    width: 90%;
+ height:50%;
+border-top: 1px solid white;
+opacity:0.4;
+
+}
+
+.music-player {
+    background-color: black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    color: white;
+}
+
+.player-left, .player-center, .player-right {
+    display: flex;
+    align-items: center;
+}
+
+.player-left {
+    flex: 1;
+    gap: 1rem;
+}
+
+.left-img {
+    height: 60px;
+    width: 60px;
+    border-radius: 5px;
+}
+
+.left-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.song-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+.song-artist {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.player-right {
+    flex: 1;
+    justify-content: flex-end;
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    margin-right: 1rem;
+}
+
+.player-right input {
+    width: 100px;
+}
+
+.player-center {
+    flex: 2;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.player-center i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.player-center i:hover {
+    opacity: 1;
+}
+
+.player-center .fa-circle-play {
+    font-size: 2rem;
+}
+
+.player-center .fa-backward-step, .player-center .fa-forward-step {
+    font-size: 1.5rem;
+}
+
+.player-center .fa-shuffle, .player-center .fa-repeat {
+    color: #1ed760;
+}
+
+.player-center .fa-heart {
+    color: #1ed760;
+}
+
+.player-center .fa-heart:hover {
+    color: red;
+}
+
+.player-center .fa-regular {
+    color: white;
+}
+
+.player-center .fa-regular:hover {
+    color: #1ed760;
+}
+
+.player-center .fa-volume-high {
+    font-size: 1.2rem;
+}
+
+.player-center input {
+    width: 100px;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.progress-bar {
+    width: 100%;
+    height: 5px;
+    background-color: #404040;
+    border-radius: 5px;
+    overflow: hidden;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.progress {
+    height: 100%;
+    background-color: #1ed760;
+    width: 30%; /* Example width, should be dynamic based on song progress */
+}
+
+.time-stamps {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    opacity: 0.7;
+    margin-top: 2px;
+}
+
+@media(max-width: 600px){
+    .sidebar{
+        display: none;
+    }
+    .main-content{
+        border-radius: 0;
+        padding: 0 1rem 0 1rem;
+    }
+    .player-left .left-info{
+        display: none;
+    }
+    .player-right input{
+        display: none;
+    }
+    .player-center input{
+        display: none;
+    }
+    .card{
+        width: 120px;
+        margin-right: 1rem;
+    }
+    .card-img{
+        width: 100%;
+    }
+}
+@media(max-width: 400px){
+    .player-center i{
+        font-size: 1rem;
+    }
+    .player-center .fa-circle-play{
+        font-size: 1.5rem;
+    }
+    .player-center .fa-backward-step, .player-center .fa-forward-step{
+        font-size: 1.2rem;
+    }
+}
+@media(max-width: 300px){
+    .player-center{
+        display: none;
+    }
+}
+@media(max-width: 250px){
+    .player-right{
+        display: none;
+    }
+}
+@media(max-width: 200px){
+    .music-player{
+        display: none;
+    }
+}
